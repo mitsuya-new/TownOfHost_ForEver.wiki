@@ -1,2 +1,2 @@
 * [Home](https://github.com/mitsuya-new/TownOfHost_ForEver/wiki)
-* [チャットコマンドについて](#チャットコマンドについて)
+* [チャットコマンドについて](https://github.com/mitsuya-new/TownOfHost_ForEver/wiki/%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
